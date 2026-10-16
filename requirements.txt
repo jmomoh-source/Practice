@@ -1,0 +1,17 @@
+# Core Application & UI
+streamlit>=1.35.0
+requests>=2.31.0
+groq>=0.9.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Vector Search & Embeddings
+numpy>=1.24.0
+
+# Webhook & API (Week 4 WhatsApp Bot)
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# Testing & Dev
+pytest>=8.0.0

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.pytest_cache/
+
+# Environment Variables & Secrets (NEVER commit real keys)
+.env
+.env.*
+!.env.example
+
+# Databases & Vector Stores
+chroma_db/
+*.db
+*.sqlite3
+
+# IDE, Agent & OS
+.vscode/
+.idea/
+.agents/
+.DS_Store
+*.swp
+
+# Streamlit Secrets
+.streamlit/secrets.toml
